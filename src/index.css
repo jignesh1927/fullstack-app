@@ -1,13 +1,88 @@
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f2f2f2;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Center container */
+.container {
+  width: 400px;
+  margin: 60px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+/* Buttons */
+button {
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 5px;
+  margin-right: 5px;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Primary button */
+.primary-btn {
+  background-color: #4a90e2;
+  color: white;
+}
+
+/* Secondary button */
+.secondary-btn {
+  background-color: #ddd;
+}
+
+/* Post card */
+.post {
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  width: 500px;
+  border-radius: 8px;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Username */
+.username {
+  font-weight: bold;
+  cursor: pointer;
+  color: #4a90e2;
+}
+
+/* Comment box */
+.comment-box {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Profile page */
+.profile {
+  align-items: center;  
+  width: 400px;
+  margin: 50px auto;
+  background: rgb(2, 153, 224);
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
 }
